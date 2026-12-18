@@ -1,10 +1,13 @@
 # Node.js event loop lab (Next.js)
 
+[Node.js event loop lab](https://node-js-engine.vercel.app)
+
 An interactive simulator of the Node.js runtime. Write Node.js code and watch the call stack,
 process.nextTick and microtask queues, the event loop phases, the libuv thread pool and how
 HTTP requests and fs calls flow through Node.
 
 Next.js (app router, JavaScript, plain CSS). No database or environment variables needed.
+https://node-js-engine.vercel.app
 
 ## Run locally
 
